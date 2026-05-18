@@ -1,0 +1,37 @@
+{
+  "name": "test-botnoi-voie",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/krmethax/test-botnoi-voie#readme",
+  "bugs": {
+    "url": "https://github.com/krmethax/test-botnoi-voie/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krmethax/test-botnoi-voie.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --project=chromium --headed",
+    "marads": "playwright test src/tests/test.spec.ts --project=chromium --headed",
+    "genskript": "playwright test src/tests/test.spec.ts --project=chromium --headed --grep \"Gen Skript\"",
+    "marads:genskript": "playwright test src/tests/test.spec.ts --project=chromium --headed --grep \"MarAds and Gen Skript\""
+  },
+  "dependencies": {
+    "playwright": "^1.57.0",
+    "playwright-core": "^1.57.0",
+    "undici-types": "^7.16.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.3"
+  }
+}
